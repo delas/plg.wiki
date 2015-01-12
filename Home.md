@@ -1,1 +1,1 @@
-Welcome to the plg-aaa wiki!
+Welcome to the plg wiki!
