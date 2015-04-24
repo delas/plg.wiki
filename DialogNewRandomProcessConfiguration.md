@@ -1,0 +1,1 @@
+This dialog can be used to set parameters for the creation of a new random process.
