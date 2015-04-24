@@ -1,0 +1,1 @@
+This dialog can be used for the configuration of a plain data object.
