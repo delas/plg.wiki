@@ -1,5 +1,5 @@
 # Menu
-* Home
+* [Home](Home)
 * PLG Dialogs
  * [](New Random Process Dialog)
  * [](New Log Dialog)
