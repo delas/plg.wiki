@@ -1,0 +1,1 @@
+This dialog can be used to handle the stream.
