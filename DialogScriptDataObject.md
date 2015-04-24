@@ -1,0 +1,1 @@
+This dialog can be used for the configuration of a data object based on a Python script.
