@@ -1,0 +1,1 @@
+This dialog can be used to set parameters for the noise configuration of the stream noise.
