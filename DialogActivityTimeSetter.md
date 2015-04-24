@@ -1,0 +1,1 @@
+This dialog can be used to set the time configuration of the selected activity.
