@@ -1,13 +1,17 @@
 # Menu
 * [Home](Home)
 * PLG Dialogs
- * [New Random Process Dialog](DialogNewRandomProcessConfiguration)
- * [New Log Dialog](DialogSimulationConfiguration)
- * [Time Configuration Dialog](DialogActivityTimeSetter)
- * []()
- * []()
- * []()
+  * [New Random Process Dialog](DialogNewRandomProcessConfiguration)
+  * [Process Evolution Configuration](DialogProcessEvolutionConfiguration)
+  * [New Log Dialog](DialogSimulationConfiguration)
+  * [Time Configuration Dialog](DialogActivityTimeSetter)
+  * Data Objects Related
+    * [Simple Data Objects](DialogSimpleDataObject)
+    * [Script Data Objects](DialogScriptDataObject)
+  * Stream Related
+    * [Simulation Configuration](DialogStreamSimulationConfiguration)
+    * [Stream Configuration](DialogStreamConfiguration)
 * Other details
  * [Managing Timestamps](Managing-Timestamps)
  * [Data Objects Definition](Data-Objects-Definition)
- * [Usage Statistics](UsageStatistics)
+* [Usage Statistics](UsageStatistics)
