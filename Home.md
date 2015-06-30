@@ -1,3 +1,4 @@
+<img align="right" src="https://pbs.twimg.com/media/CFnvOpwWgAEvHex.png:large" width="500" />
 ### Help Pages
 * PLG Dialogs
   * [New Random Process Dialog](DialogNewRandomProcessConfiguration)
@@ -15,5 +16,3 @@
  * [Managing Timestamps](Managing-Timestamps)
  * [Data Objects Definition](Data-Objects-Definition)
 * [Usage Statistics](UsageStatistics)
-
-![](https://pbs.twimg.com/media/CFnvOpwWgAEvHex.png:large)
