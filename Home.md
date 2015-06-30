@@ -1,1 +1,1 @@
-Welcome to the plg wiki!
+![](https://pbs.twimg.com/media/CFnvOpwWgAEvHex.png:large)
