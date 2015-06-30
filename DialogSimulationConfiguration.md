@@ -3,7 +3,7 @@ This dialog can be used to set parameters for the creation of a new log simulati
 - _Configuration presets_: whether a predefined noise preset should be used;
 - _New log name_: the name of the log to generate;
 - _Number of traces_: the number of traces of the new log;
-- Noise:
+- Noise (see [\[1\]](#References) for more information):
   - _Change activity name probability_: the probability of changing an activity name;
   - _Trace missing head probability_: the probability that a trace is missing its _head_;
   - _Trace missing tail probability_: the probability that a trace is missing its _tail_;
@@ -18,3 +18,6 @@ This dialog can be used to set parameters for the creation of a new log simulati
   - _Tail max size_: the maximum size of a trace tail (randomly picked, with minimum value, by default, set to 1);
   - _Episode max size_: the maximum size of an episode (randomly picked, with minimum value, by default, set to 1);
   - _Integer data object error delta_: the delta used to change an integer data object in case of noise (the new value will be randomly picked between `old-value - delta` and `old-value + delta`).
+
+### References
+1. Christian Günther: [_Process mining in Flexible Environments_](http://alexandria.tue.nl/extra2/200911996.pdf). PhD thesis, Technische Universiteit Eindhoven, Eindhoven (2009)
