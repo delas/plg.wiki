@@ -1,4 +1,3 @@
-### Help Pages
 * PLG Dialogs
   * [New Random Process Dialog](DialogNewRandomProcessConfiguration)
   * [Process Evolution Configuration](DialogProcessEvolutionConfiguration)
