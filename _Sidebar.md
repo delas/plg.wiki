@@ -11,6 +11,7 @@
   * Stream Related
     * [Simulation Configuration](DialogStreamSimulationConfiguration)
     * [Stream Configuration](DialogStreamConfiguration)
+    * [Stream Process](DialogStreamProcess)
 * Conventions for Imported BPMN Models
  * [Managing Timestamps](Managing-Timestamps)
  * [Data Objects Definition](Data-Objects-Definition)
