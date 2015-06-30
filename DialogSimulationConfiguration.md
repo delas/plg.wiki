@@ -3,14 +3,14 @@ This dialog can be used to set parameters for the creation of a new log simulati
 - _Configuration presets_: whether a predefined noise preset should be used;
 - _New log name_: the name of the log to generate;
 - _Number of traces_: the number of traces of the new log;
-- Noise (see [\[1\]](#References) for more information):
+- Noise (see [\[1\]](#user-content-references) for more information):
   - _Change activity name probability_: the probability of changing an activity name;
-  - _Trace missing head probability_: the probability that a trace is missing its _head_;
-  - _Trace missing tail probability_: the probability that a trace is missing its _tail_;
-  - _Trace missing episode probability_: the probability that a trace is missing an _episode_;
-  - _Perturbed event order probability_: the probability that two events are in inverted order;
-  - _Doubled event probability_: the probability that an event is doubled;
-  - _Alien event probability_: the probability that an alien event is added to the trace;
+  - _Trace missing head probability_: the probability that a trace is missing its _head_ [\[1\]](#user-content-references);
+  - _Trace missing tail probability_: the probability that a trace is missing its _tail_ [\[1\]](#user-content-references);
+  - _Trace missing episode probability_: the probability that a trace is missing an _episode_ [\[1\]](#user-content-references);
+  - _Perturbed event order probability_: the probability that two events are in inverted order [\[1\]](#user-content-references);
+  - _Doubled event probability_: the probability that an event is doubled [\[1\]](#user-content-references);
+  - _Alien event probability_: the probability that an alien event is added to the trace [\[1\]](#user-content-references);
   - _Integer data object error probability_: the probability that an integer data object contains an error;
   - _String data object error probability_: the probability that a string data object contains an error (i.e., a completely different string);
 - Noise configuration:
