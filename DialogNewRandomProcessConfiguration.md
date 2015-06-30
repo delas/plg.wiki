@@ -10,3 +10,5 @@ This dialog can be used to set parameters for the creation of a new random proce
 - _XOR weight_: the weight of the XOR split/join pattern;
 - _Loop weight_: the weight of the loop pattern;
 - _Data objects probability_: probability of adding a data object to an activity.
+
+![](https://github.com/delas/plg/blob/master/stuff/wiki/screenshots/DialogNewRandomProcessConfiguration.png)
