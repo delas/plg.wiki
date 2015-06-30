@@ -1,3 +1,4 @@
+<img align="right" src="https://github.com/delas/plg/blob/master/stuff/wiki/screenshots/DialogProcessEvolutionConfiguration.png" width="300" />
 This dialog can be used to set parameters for the evolution of an already-existing process. The parameters are:
 - _New process name_: the name of the new process that will be created;
 - _Maximum depth_: the maximum number of nested patters (useful to control the maximum size of processes);
@@ -11,5 +12,3 @@ This dialog can be used to set parameters for the evolution of an already-existi
 - _Loop weight_: the weight of the loop pattern;
 - _Data objects probability_: probability of adding a data object to an activity;
 - _Evolution probability_: the probability that an activity is subject to evolution.
-
-![](https://github.com/delas/plg/blob/master/stuff/wiki/screenshots/DialogProcessEvolutionConfiguration.png)
