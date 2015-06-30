@@ -4,12 +4,12 @@ The anonymous statistics collected include:
   - `APPLICATION_STARTED`;
   - `APPLICATION_CLOSED`;
   - `PROCESS_RANDOMIZED`;
-  - `PROCESS_OPENED` (no information on the filesystem is logged);
-  - `PROCESS_SAVED` (no information on the filesystem is logged);
+  - `PROCESS_OPENED` (no information on the filesystem is recorded);
+  - `PROCESS_SAVED` (no information on the filesystem is recorded);
   - `PROCESS_EVOLVED`;
   - `PROCESS_DELETED`;
   - `LOG_GENERATED`;
-  - `STREAM_CONFIGURED` (no host information is logged);
+  - `STREAM_CONFIGURED` (no host information is recorded);
   - `STREAM_STARTED`;
   - `STREAM_STOPPED`;
   - `CHANGED_CONSOLE_VISIBILITY`.
