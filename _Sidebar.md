@@ -16,3 +16,4 @@
  * [Managing Timestamps](Managing-Timestamps)
  * [Data Objects Definition](Data-Objects-Definition)
 * [Usage Statistics](UsageStatistics)
+* [Releases History](ReleasesHistory)
