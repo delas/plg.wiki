@@ -1,9 +1,10 @@
 ### 2.0.3
-* Release date: not yet released
+* Release date: TBA
 * Release info
-  * Improved timing for streamed events
-  * Added export of processes as TPN file
-  * Version 2.0.2 skipped
+  * [```libPlgStream```] Improved timing for streamed events
+  * [```libPlg```] Added export of processes as [TPN file](http://www.win.tue.nl/~hverbeek/doku.php?id=projects:prom:plug-ins:import:tpn)
+  * [```plg```] Added CLI argument to avoid new version check (```--no-version-check```)
+  * Version 2.0.2 skipped for _internal reasons_
 
 ### 2.0.1
 * Release date: 2015-05-22
