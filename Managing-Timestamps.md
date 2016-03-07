@@ -1,10 +1,18 @@
 # Managing Timestamps
 
-This page describes how to specify timing information in PLG.
+This page describes how to specify timing information in PLG. You can access these settings by right-clicking on an activity:
+
+![](https://github.com/delas/plg/blob/master/stuff/wiki/screenshots/MenuActivityRightClick.png)
+
+Once you clicked on the `Activity time` menu, this dialog will open:
+
+![](https://github.com/delas/plg/blob/master/stuff/wiki/screenshots/DialogActivityTimeSetter.png)
+
+Alternatively, if you are modeling the process using Signavio, you can enter the scripts in the `documentation` field of the activity
 
 ## Activity Duration
 
-It is possible to specify the duration of an activity by adding a [Python](http://www.python.org) script by right-clicking on an activity (or in its `documentation` field if the model is designed in Signavio). This script is requires to contain a function called `time_lasted` that must accept a string as only parameter. This function will be called, with the case id as parameter, every time the given activity has to be simulated. This function must return a `long` value, that represents the number of seconds of the given instance of the activity. An example of valid script is:
+It is possible to specify the duration of an activity by adding a [Python](http://www.python.org). This script is requires to contain a function called `time_lasted` that must accept a string as only parameter. This function will be called, with the case id as parameter, every time the given activity has to be simulated. This function must return a `long` value, that represents the number of seconds of the given instance of the activity. An example of valid script is:
 ```python
 def time_lasted(caseid):
    return 60
