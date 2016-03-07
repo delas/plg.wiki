@@ -4,7 +4,7 @@ This page describes how to specify timing information in PLG.
 
 ## Activity Duration
 
-It is possible to specify the duration of an activity by adding a [Python](http://www.python.org) script in its `documentation` field. This script is requires to contain a function called `time_lasted` that must accept a string as only parameter. This function will be called, with the case id as parameter, every time the given activity has to be simulated. This function must return a `long` value, that represents the number of seconds of the given instance of the activity. An example of valid script is:
+It is possible to specify the duration of an activity by adding a [Python](http://www.python.org) script by right-clicking on an activity (or in its `documentation` field if the model is designed in Signavio). This script is requires to contain a function called `time_lasted` that must accept a string as only parameter. This function will be called, with the case id as parameter, every time the given activity has to be simulated. This function must return a `long` value, that represents the number of seconds of the given instance of the activity. An example of valid script is:
 ```python
 def time_lasted(caseid):
    return 60
