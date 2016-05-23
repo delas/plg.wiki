@@ -12,7 +12,7 @@
     * [Simulation Configuration](DialogStreamSimulationConfiguration)
     * [Stream Configuration](DialogStreamConfiguration)
     * [Stream Process](DialogStreamProcess)
-* Conventions for Imported BPMN Models
+* Advanced Conventions
  * [Managing Timestamps](Managing-Timestamps)
  * [Data Objects Definition](Data-Objects-Definition)
 * [Usage Statistics](UsageStatistics)
