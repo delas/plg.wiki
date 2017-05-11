@@ -1,5 +1,6 @@
 <img align="right" src="https://github.com/delas/plg/blob/master/stuff/wiki/screenshots/DialogSimulationConfiguration.png" width="300" />
 This dialog can be used to set parameters for the creation of a new log simulating the selected process. The parameters are:
+
 - _Configuration presets_: whether a predefined noise preset should be used;
 - _New log name_: the name of the log to generate;
 - _Number of traces_: the number of traces of the new log;
