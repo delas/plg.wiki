@@ -1,5 +1,6 @@
 <img align="right" src="https://github.com/delas/plg/blob/master/stuff/wiki/screenshots/DialogProcessEvolutionConfiguration.png" width="300" />
 This dialog can be used to set parameters for the evolution of an already-existing process. The parameters are:
+
 - _New process name_: the name of the new process that will be created;
 - _Maximum depth_: the maximum number of nested patters (useful to control the maximum size of processes);
 - _Max AND branches_: the maximum number of branches (the minimum, by default, is 2) for AND splits;
