@@ -13,7 +13,7 @@
     * [Stream Configuration](DialogStreamConfiguration)
     * [Stream Process](DialogStreamProcess)
 * Advanced Conventions
- * [Managing Timestamps](Managing-Timestamps)
- * [Data Objects Definition](Data-Objects-Definition)
+  * [Managing Timestamps](Managing-Timestamps)
+  * [Data Objects Definition](Data-Objects-Definition)
 * [Usage Statistics](UsageStatistics)
 * [Releases History](ReleasesHistory)
